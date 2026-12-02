@@ -1,2 +1,13 @@
 ^.*\.Rproj$
 ^\.Rproj\.user$
+^_site$
+^\.ci-library$
+^_ci-check$
+^\.github$
+^docs$
+^pkgdown$
+^_pkgdown\.yml$
+^README\.Rmd$
+^\.travis\.yml$
+^codecov\.yml$
+^Untitled\.R$

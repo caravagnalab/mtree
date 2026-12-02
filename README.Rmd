@@ -14,7 +14,8 @@ knitr::opts_chunk$set(
 # mtree <a href='https://caravagn.github.io/mtree/'> <img src='man/figures/logo.png' align="right" height="139" /> </a>
 
 <!-- badges: start -->
-[![Travis build status](https://travis-ci.org/caravagn/mtree.svg?branch=master)](https://travis-ci.org/caravagn/mtree)
+
+[![Package CI · pkgdown and R CMD check](https://github.com/caravagnalab/mtree/actions/workflows/package-ci.yaml/badge.svg)](https://github.com/caravagnalab/mtree/actions/workflows/package-ci.yaml)
 [![Lifecycle: maturing](https://img.shields.io/badge/lifecycle-maturing-blue.svg)](https://www.tidyverse.org/lifecycle/#maturing)
 [![](https://img.shields.io/badge/Part%20of-evoverse-blue.svg)](https://caravagn.github.io/evoverse)
 <!-- badges: end -->

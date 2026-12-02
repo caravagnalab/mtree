@@ -33,13 +33,6 @@ of \code{store.max} are returned to the user (these are selected following the
 ranking).}
 
 \item{evaluation}{How Suppes conditions should be evaluated (`>=` or `>`).}
-
-\item{M}{The adjacency matrix defined to connect all the nodes of this tree.}
-
-\item{score}{A scalar score that can be associated to this tree.}
-
-\item{annotation}{Any string annotation that one wants to add to this `ctree`.
-This will be used by some of the plotting functions that display `ctree` objects.}
 }
 \value{
 An list of objects of class \code{"mtree"} that represent the trees that

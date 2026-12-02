@@ -16,7 +16,6 @@
 #'
 #' @param x An \code{mtree} tree.
 #' @param alpha_level Alpha level for the test, default is 0.05.
-#' @param ... Extra parameters, not used.
 #'
 #' @return A \code{ggplot} plot.
 #' 

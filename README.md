@@ -3,8 +3,8 @@
 
 <!-- badges: start -->
 
+[![Package CI · pkgdown and R CMD check](https://github.com/caravagnalab/mtree/actions/workflows/package-ci.yaml/badge.svg)](https://github.com/caravagnalab/mtree/actions/workflows/package-ci.yaml)
 [![Travis build
-status](https://travis-ci.org/caravagn/mtree.svg?branch=master)](https://travis-ci.org/caravagn/mtree)
 [![Lifecycle:
 maturing](https://img.shields.io/badge/lifecycle-maturing-blue.svg)](https://www.tidyverse.org/lifecycle/#maturing)
 [![](https://img.shields.io/badge/Part%20of-evoverse-blue.svg)](https://caravagn.github.io/evoverse)

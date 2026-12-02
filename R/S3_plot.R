@@ -19,7 +19,7 @@
 #' @return A \code{ggplot} plot of the tree.
 #'
 #' @import crayon
-#' @import igraph
+#' @rawNamespace import(igraph, except = c(groups, "%s%"))
 #' @import tidygraph
 #' @import ggraph
 #' @import ggrepel

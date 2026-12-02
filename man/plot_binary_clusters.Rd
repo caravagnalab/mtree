@@ -10,8 +10,6 @@ plot_binary_clusters(x, ...)
 \item{x}{An \code{mtree} tree.}
 
 \item{...}{Extra parameters, not used.}
-
-\item{patient}{A patient id.}
 }
 \value{
 A \code{ggplot} plot.

@@ -6,7 +6,6 @@
 #' numbers used in the evaluation.
 #'
 #' @param x An \code{mtree} tree.
-#' @param patient A patient id.
 #' @param ... Extra parameters, not used.
 #'
 #' @return A \code{ggplot} plot.
