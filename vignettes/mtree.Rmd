@@ -23,7 +23,7 @@ old.hooks <- fansi::set_knit_hooks(knitr::knit_hooks)
 
 The `mtree` is a package to implement basic functions to create, manipulate and visualize mutation trees. A mutation tree is a tree built from  binary sequencing data that reports the presence or absence of a set of somatic variants (mutations, copy number etc.) in multiple tumour biopsies.
 
-The trees created with `mtree` are used inside [REVOLVER](https://github.com/caravagn/revolver), a package that implements one algorithm to determine [repeated cancer evolution from multi-region sequencing data of human cancers](https://www.nature.com/articles/s41592-018-0108-x). 
+The trees created with `mtree` are used inside [REVOLVER](https://github.com/caravagnalab/revolver), a package that implements one algorithm to determine [repeated cancer evolution from multi-region sequencing data of human cancers](https://www.nature.com/articles/s41592-018-0108-x).
 
 
 ```{r setup, message=F, warning=F}
@@ -95,7 +95,7 @@ print(x)
 summary(x)
 ```
 
-Then some plotting functions for the tree. A tree layout is used to display the mutation tree and the information transfer, which corresponds to the ordering of the drivers annnotated in the tree. This terminology is borrowed from the [REVOLVER](https://github.com/caravagn/revolver) algorithm, where it is used to refer to the set of trajectories that a patient "transfers" to another patient during the fit.
+Then some plotting functions for the tree. A tree layout is used to display the mutation tree and the information transfer, which corresponds to the ordering of the drivers annnotated in the tree. This terminology is borrowed from the [REVOLVER](https://github.com/caravagnalab/revolver) algorithm, where it is used to refer to the set of trajectories that a patient "transfers" to another patient during the fit.
 ```{r, fig.height=4, fig.width=5}
 plot(x)
 plot_information_transfer(x)

@@ -12,6 +12,8 @@ Description: mtree reconstructs tumour mutation trees from binary profiles that
     package provides functions to generate, visualise and summarise trees for
     studies of the order of somatic events.
 License: GPL-3
+URL: https://caravagnalab.github.io/mtree/, https://github.com/caravagnalab/mtree
+BugReports: https://github.com/caravagnalab/mtree/issues
 Encoding: UTF-8
 LazyData: true
 Depends: R (>= 2.10)

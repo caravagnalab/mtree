@@ -42,7 +42,7 @@
     
     pk = 'mtree'
     pk_l = 'Mutation trees in cancer'
-    www = "https://caravagn.github.io/mtree/"
+    www = "https://caravagnalab.github.io/mtree/"
     em = "gcaravagn@gmail.com"
     
     cli::cli_alert_success(
